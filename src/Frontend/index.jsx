@@ -18,7 +18,7 @@ const Frontend = () => {
         <Contact />
       </main>
       <footer className="border-t border-slate-100 flex items-center justify-center gap-1 bg-slate-50/50 py-6 text-center text-sm text-slate-500">
-        © {year} .<p className='text-emerald-600'>Muhammad Awais</p>. All right reserved.
+        © {year} . All right reserved by <p className='text-emerald-600'>Muhammad Awais</p>.
       </footer>
     </div>
   )
